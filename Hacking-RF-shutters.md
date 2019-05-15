@@ -4,8 +4,8 @@ When I first looked up and start to research how I can close or open my shutters
 So, my first thought was about commiting it via wiring... shouldn't be very hard, right?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared1.JPG" width=360/>
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared2.JPG" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared1.JPG" width=280/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared2.JPG" width=280/>
 </p>
 
 Technically speaking it's all about replacing the already-installed buttons by some kind of relay system to manage high power sources.
