@@ -1,7 +1,7 @@
 ## Introduction
-When I first looked up and start to research how I can interface with my shutters to develop a domotic system, I read the shutters instructions and basically there are two options to accomplish it, via wiring or radio-frecuency (using the hand transmitter). There are about 6 buttons in my room, two pairs per shutter (up and down). 
+When I first looked up and start to research how I can interface with my shutters to develop a domotic system, I read the shutters instructions and basically there are two options to accomplish it, via wiring or radio-frecuency (using the hand transmitter).
 
-The images only shows 2 pairs because somehow the one who did the holes didn't measured well the distances..
+There are about **6 buttons** in my room, two pairs per shutter (up and down). The images only shows 2 pairs because somehow the one who did the holes for the buttons moved 10 cm left.
 
 So, my first thought was about commiting it via wiring... shouldn't be very hard, right?
 
@@ -9,7 +9,7 @@ So, my first thought was about commiting it via wiring... shouldn't be very hard
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared1.JPG" width=280/>
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared2.JPG" width=280/>
 </p>
-Technically speaking it's all about replacing the already-installed buttons by some kind of relay system to manage high power sources.
+Technically speaking it's all about replacing the already-installed buttons by some kind of relay system to manage high power sources and interface them with a microcontroller.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared3.JPG" width=360/>
 </p>
