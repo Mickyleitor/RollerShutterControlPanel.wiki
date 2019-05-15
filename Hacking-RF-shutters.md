@@ -14,3 +14,13 @@ Technically speaking it's all about replacing the already-installed buttons by s
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared3.JPG" width=360/>
 </p>
 
+## First approach
+As you can see the factor limiting here is the space available for the whole system which is, by the way:
+* A low cost high compacted microcontroller, like Arduino Mini Pro.
+* Six electromechanical relays, precisely disposed in a way all fit well.
+* A AC-DC Converter to power the microcontroller.
+* A LCD 16x2 I2C device.
+* Four mechanical buttons.
+* An USB-TTL converter in case an OTA update on the software is needed.
+
+With this in mind, I modelled the environment with highly measured accuracy to visually placing all elements before make any bought or just to know the viability of the project.
