@@ -14,7 +14,7 @@ Technically speaking it's all about replacing the already-installed buttons by s
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared3.JPG" width=360/>
 </p>
 
-## Interfacing via Mechanical switchs.
+## Interfacing via Mechanical switchs
 As you can see the factor limiting here is the space available for the whole system.
 With this in mind, I modelled the environment with high accuracy to visually placing all elements before make any bought or just to know the viability of the project.
 <p align="center">
@@ -24,4 +24,13 @@ The conclusion I reached was that with this approach I will get a bunch of relay
 
 Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later.
 
-## Interfacing emulating Radio frecuency emitter.
+## Interfacing emulating a Radio frecuency hand transmitter
+All my shutter was installed with its own hand transmitter and I know almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and make sure the subsecuent key sent by the other end is the same key plus a number. 
+
+Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
+
+### Time to decrypt
+I connected my Yaesu VR-120D scanner frecuency to my PC using an 3.5 mm audio jack. Configured the line as microphone device, It's time to check if there are a good quality in the received signal.
+
+As I'm not a producer expert I downloaded Audacity (free), waiting to record the signal and clearly see all pulses in the message.
+I simply got one of the hand transmitter, start to record the audio and repeated the same command a lot of time.
