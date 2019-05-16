@@ -25,7 +25,7 @@ The conclusion I reached was that with this approach I will get a bunch of relay
 _Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later._
 
 ## Emulating a Radio frecuency hand transmitter
-All my shutters was installed with its own hand transmitter and I know that almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and make sure the subsecuent key sent by the other end is the same key plus a number. 
+All my shutters was installed with its own hand transmitter and I know that almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and make sure the subsecuent key sent by the other end follow a pseudo-random key according to a known generator.
 
 Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
