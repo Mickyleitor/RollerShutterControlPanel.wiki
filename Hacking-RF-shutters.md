@@ -22,7 +22,7 @@ With this in mind, I modelled the environment with high accuracy to visually pla
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside), an annoying "click" sound everytime the system close or open the shutter and I  thought if there are other way to manipulate the shutters.
 
-Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later.
+_Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later._
 
 ## Emulating a Radio frecuency hand transmitter
 All my shutter was installed with its own hand transmitter and I know almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and make sure the subsecuent key sent by the other end is the same key plus a number. 
