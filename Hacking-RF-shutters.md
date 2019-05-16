@@ -21,6 +21,7 @@ With this in mind, I modelled the environment with high accuracy to visually pla
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3dmodel/WireframeRelays3D.png" width=360/>
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside), an annoying "click" sound everytime the system close or open the shutter.
+
 Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later.
 
 ## Final approach
