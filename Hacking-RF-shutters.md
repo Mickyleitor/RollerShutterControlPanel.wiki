@@ -18,7 +18,7 @@ Technically speaking it's all about replacing the already-installed buttons by s
 As you can see the factor limiting here is the space available for the whole system.
 With this in mind, I modelled the environment with high accuracy to visually placing all elements before make any bought or just to know the viability of the project.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3dmodel/WireframeRelays3D.png" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRelays3D.png" width=360/>
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside), an annoying "click" sound everytime the system close or open the shutter and I  thought if there are other way to manipulate the shutters.
 
