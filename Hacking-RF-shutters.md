@@ -29,8 +29,8 @@ All my shutter was installed with its own hand transmitter and I know almost eve
 
 Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
-### Time to decrypt
-I connected my Yaesu VR-120D scanner frecuency to my PC using an 3.5 mm audio jack. Configured the line as microphone device, It's time to check if there are a good quality in the received signal.
+### Decrypting the signal
+I connected my Yaesu VR-120D scanner frecuency to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
 
 As I'm not a producer expert I downloaded Audacity (free), waiting to record the signal and clearly see all pulses in the message.
 I simply got one of the hand transmitter, start to record the audio and repeated the same command a lot of time.
