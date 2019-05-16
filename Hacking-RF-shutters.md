@@ -14,7 +14,7 @@ Technically speaking it's all about replacing the already-installed buttons by s
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared3.JPG" width=360/>
 </p>
 
-## First approach
+## Interfacing via Mechanical switchs.
 As you can see the factor limiting here is the space available for the whole system.
 With this in mind, I modelled the environment with high accuracy to visually placing all elements before make any bought or just to know the viability of the project.
 <p align="center">
@@ -24,4 +24,4 @@ The conclusion I reached was that with this approach I will get a bunch of relay
 
 Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later.
 
-## Final approach
+## Interfacing emulating Radio frecuency emitter.
