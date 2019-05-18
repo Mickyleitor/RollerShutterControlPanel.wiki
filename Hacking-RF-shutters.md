@@ -50,7 +50,11 @@ Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver.
 It succesfully opened the shutter!!
 
 This was the point where I thought something is going wrong with my predictions as it doesn't follow any rolling key.
+
 Why? Because if it were a rolling key algoritm then the message may be different as what we replicated and the shutter controller wouldn't accepted the "replicated"-key as valid.
 
 ### Decrypting the signal
+I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algoritms but I'm not a security expert thereupon I choosed record the signal, save it and reproduce when needed.
 
+It should be desirable, in the future, know the encryption algorithm so I can make a more efficient MCU memory usage.
+### Recording all commands
