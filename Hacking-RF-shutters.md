@@ -22,6 +22,7 @@ With this in mind, I modelled the environment with high accuracy to visually pla
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside), an annoying "click" sound everytime the system close or open the shutter and I  thought if there are other way to manipulate the shutters.
 
+
 _Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later._
 
 ## Emulating a Radio frecuency hand transmitter
@@ -29,7 +30,7 @@ All my shutters was installed with its own hand transmitter and I know that almo
 
 Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
-### Decrypting the signal
+### Getting the signal
 I connected my Yaesu VR-120D scanner frecuency tunned on 433 Mhz to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
 
 As I'm not an audio expert I downloaded Audacity to record the signal and clearly see all the pulses in the message. I simply got one of the hand transmitter, tunned the scanner to 433 Mhz (I supposed this as it's where the vast majority of device are), start to record the audio and repeated the same command (from the hand transmitter) a lot of times.
@@ -40,8 +41,16 @@ And... this is what I get:
 </p>
 Pretty cool, eh? 
 
-Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver connecting the DATA pin to AUDIO L/R channel. And...
+### Replicating the signal
+Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections.
 
 <p align="center">
   <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Building/Opening.gif" width=360/>
 </p>
+It succesfully opened the shutter!!
+
+This was the point where I thought something is going wrong with my predictions as it doesn't follow any rolling key.
+Why? Because if it were a rolling key algoritm then the message may be different as what we replicated and the shutter controller wouldn't accepted the "replicated"-key as valid.
+
+### Decrypting the signal
+
