@@ -36,10 +36,12 @@ As I'm not an audio expert I downloaded Audacity to record the signal and clearl
 
 And... this is what I get:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacityrecord.jpg" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacityrecord.jpg" width=720/>
 </p>
-Pretty cool, eh? Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver connecting the DATA pin to AUDIO L/R channel. And...
+Pretty cool, eh? 
+
+Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver connecting the DATA pin to AUDIO L/R channel. And...
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Opening.gif" width=360/>
+  <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Building/Opening.gif" width=360/>
 </p>
