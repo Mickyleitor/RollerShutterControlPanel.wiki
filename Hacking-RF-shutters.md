@@ -30,7 +30,12 @@ All my shutters was installed with its own hand transmitter and I know that almo
 Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
 ### Decrypting the signal
-I connected my Yaesu VR-120D scanner frecuency to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
+I connected my Yaesu VR-120D scanner frecuency tunned on 433 Mhz to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
 
-As I'm not a producer expert I downloaded Audacity (free), waiting to record the signal and clearly see all pulses in the message.
-I simply got one of the hand transmitter, start to record the audio and repeated the same command a lot of time.
+As I'm not an audio expert I downloaded Audacity to record the signal and clearly see all the pulses in the message. I simply got one of the hand transmitter, tunned the scanner to 433 Mhz (I supposed this as it's where the vast majority of device are), start to record the audio and repeated the same command (from the hand transmitter) a lot of times.
+
+And... this is what I get:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacityrecord.jpg" width=360/>
+</p>
+Pretty cool, eh? Inmediately I tried to replicated the command by using a [cheap 433 Mhz receiver](https://www.amazon.es/Arduino-433mhz/s?k=Arduino+433mhz) connecting the DATA pin to AUDIO L/R channel. And...
