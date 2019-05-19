@@ -67,9 +67,25 @@ I looked carefully at the pattern and noticed that at the beginning and the fina
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypattern.jpg" width=720/>
 </p>
 Later, I created a program in arduino IDE to automate the proccess to get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving in a buffer all the 92 subsecuent bits with a 490 uS delay in every bit.
-
-It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console. I quickly saved the 9 commands in a pair of hours:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Montaje2.jpg" width=360/>
+</p>
+It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly save the 9 commands in a pair of hours:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/>
 </p>
-### Recording all commands
+
+### Making a prototype
+The next step was modify the 3d model. Instead of using relays we will use radio modules so a proper representation of the new model could be something like this:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3dmodel/WireframeRadio3D.png" width=720/>
+</p>
+All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical Drawings). But before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=720/>
+</p>
+
+After some time programming the functions (and thinking on how to compact all information of all key codes in an Atmega 328P), I sucessfully tested the Radio frecuency commands using the prototype:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
+</p>
