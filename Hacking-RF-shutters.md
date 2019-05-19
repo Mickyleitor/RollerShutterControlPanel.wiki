@@ -80,12 +80,12 @@ The next step was modify the 3d model. Instead of using relays we will use radio
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=720/>
 </p>
-All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical Drawings). But before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
+All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical Drawings) but before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=720/>
 </p>
 
-After some time programming the functions (and thinking on how to compact all information of all key codes in an Atmega 328P), I sucessfully tested the Radio frecuency commands using the prototype:
+After some time programming the functions (and thinking on how to compact all key code information in an Atmega 328P), I sucessfully tested the Radio frecuency commands using the prototype:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
 </p>
