@@ -89,3 +89,5 @@ After some time programming the functions (and thinking on how to compact all ke
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
 </p>
+### Conclusions
+
