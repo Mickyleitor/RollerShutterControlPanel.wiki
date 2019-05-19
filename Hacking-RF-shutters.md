@@ -78,7 +78,7 @@ It's literally a looped code delaying 490 uS and saving in an array the logic le
 ### Making a prototype
 The next step was modify the 3d model. Instead of using relays we will use radio modules so a proper representation of the new model could be something like this:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3dmodel/WireframeRadio3D.png" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=720/>
 </p>
 All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical Drawings). But before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
 <p align="center">
