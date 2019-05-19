@@ -37,7 +37,7 @@ As I'm not an audio expert I downloaded Audacity to record the signal and clearl
 
 And... this is what I get:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacityrecord.jpg" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitymessage.jpg" width=720/>
 </p>
 Pretty cool, eh? 
 
@@ -57,4 +57,19 @@ Why? Because if it were a rolling key algoritm then the message may be different
 I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algoritms but I'm not a security expert thereupon I choosed record the signal, save it and reproduce when needed.
 
 It should be desirable, in the future, know the encryption algorithm so I can make a more efficient MCU memory usage.
+### Recording all commands
+I created an excel containing all bits for each message but this task wasn't easy and I needed to automate the proccess in someway. I measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypulse.jpg" width=720/>
+</p>
+I looked carefully at the pattern and noticed that at the beginning and the final of each message there was the sequence "0000111100001111000011111111"
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypattern.jpg" width=720/>
+</p>
+Later, I created a program in arduino IDE to automate the proccess to get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving in a buffer all the 92 subsecuent bits with a 490 uS delay in every bit.
+
+It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console. I quickly saved the 9 commands in a pair of hours:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/>
+</p>
 ### Recording all commands
