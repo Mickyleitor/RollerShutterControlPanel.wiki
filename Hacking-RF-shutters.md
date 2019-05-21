@@ -73,6 +73,8 @@ Later, I created a program in arduino IDE to automate the proccess to get all me
 It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly save the 9 commands in a pair of hours:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/>
+
+_This datagram contains faked information for security reasons_
 </p>
 
 ### Making a prototype
@@ -89,5 +91,6 @@ After some time programming the functions (and thinking on how to compact all ke
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
 </p>
+
 ### Conclusions
 
