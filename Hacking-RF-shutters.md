@@ -99,4 +99,4 @@ Tested all RF functions and finished a Minimum Viable product I designed and pro
 </p>
 
 ### The future
-As long as I'm advancing in the project I'm learning a lot of engineering knowledge ranging from 3d printing tricks to encryption algoritms. The most intuitive part of this was replicating the signal but as I wrote before, it should be better know the encryption algorithm so I can program a new way to generate the messages by using a library.
+As i'm advancing in the project I'm learning a lot of engineering knowledge ranging from 3d printing tricks to encryption algoritms. The most intuitive part of this was replicating the signal but as I wrote before, it should be better know the encryption algorithm so I can program a new way to generate the messages by using a library.
