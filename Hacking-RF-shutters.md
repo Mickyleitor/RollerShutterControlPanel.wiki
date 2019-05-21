@@ -42,7 +42,7 @@ And... this is what I get:
 Pretty cool, eh? 
 
 ### Replicating the signal
-Inmediately I tried to replicated the command by using a cheap 433 Mhz receiver. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections.
+Inmediately I tried to replicate the command by using a cheap 433 Mhz receiver. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections.
 
 <p align="center">
   <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Building/Opening.gif" width=360/>
