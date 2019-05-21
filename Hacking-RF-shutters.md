@@ -72,9 +72,9 @@ Later, I created a program in arduino IDE to automate the proccess to get all me
 </p>
 It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly save the 9 commands in a pair of hours:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/>
-
-_This datagram contains faked information for security reasons_
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/></p>
+<p align="center">
+This datagram contains faked information for security reasons
 </p>
 
 ### Making a prototype
@@ -92,5 +92,11 @@ After some time programming the functions (and thinking on how to compact all ke
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
 </p>
 
-### Conclusions
+I designed and produced a new PCB containing the RF modules so that's hopefully what will be used in the final product, there are more information of the [3D printing proccess](https://github.com/Mickyleitor/DomoticShutter/wiki/3D-Printed-parts) and the [new PCB](https://github.com/Mickyleitor/DomoticShutter/wiki/Schematics-&-Mechanical-drawings) in the wiki sections.
+<p align="center">
+<img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_FrontLCD.png" width=280/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Front.png" width=280/>
+<img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Back.png" width=280/>
+</p>
 
+### The future
+As long as I'm advancing in the project I'm learning a lot of engineering knowledge ranging from 3d printing tricks to encryption algoritms. The most intuitive part of this was replicating the signal but as I wrote before, it should be better know the encryption algorithm so I can program a new way to generate the messages by using a library.
