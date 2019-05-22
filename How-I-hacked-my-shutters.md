@@ -53,7 +53,7 @@ Why? Because if it were a rolling key algoritm then the message should be differ
 ### Decrypting the signal
 I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algorithms but since I'm not a security expert I choosed record the raw signal, save it and reproduce when needed.
 
-It's desirable, in the future, know the encryption algorithm so I can make a more efficient MCU memory usage.
+It's desirable, in the future, know the encryption algorithm so I can make a more efficient [MCU memory usage](https://github.com/Mickyleitor/DomoticShutter/wiki/EEPROM-Data-registers).
 ### Recording all commands
 I created an excel containing all bits of each message. This task wasn't easy to do and I needed to automate the proccess in someway. I measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
 <p align="center">
