@@ -53,7 +53,7 @@ I tested again with three more commands and successfully worked so I researched 
 
 It's desirable, in the future, know the encryption algorithm so I can make a more efficient [MCU memory usage](https://github.com/Mickyleitor/DomoticShutter/wiki/EEPROM-Data-registers).
 ### Recording all commands
-I created an excel containing all bits of each message. This task wasn't easy to do and I needed to automate the proccess in someway. I measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
+I created an excel containing all bits of each message. This task wasn't easy to do and I needed to automate the proccess in someway. Therefore i measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypulse.jpg" width=720/>
 </p>
