@@ -14,7 +14,7 @@ Technically speaking it's all about replacing the already-installed buttons by s
 As you can see the factor limiting here is the space available for the whole system.
 To get an idea of the system I modelled the environment and placed all elements before make any purchase (or just to know the viability of the project).
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRelays3D.png" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRelays3D.png" width=720/>
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside). Also, an annoying "click" sound everytime the system close or open the shutter. Finally I went for the second way to manipulate the shutters, via radio frecuency.
 
@@ -63,7 +63,7 @@ I looked carefully at the pattern and noticed that at the beginning and the fina
 </p>
 And with both assumptions I created a program in arduino IDE to automate the proccess and get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving the following 92 bits in a buffer with a 490 uS delay in every bit.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Montaje2.jpg" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Montaje2.jpg" width=720/>
 </p>
 
 The code is literally a loop which is delaying 490 uS each bit and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly get all commands, saving a lot of time:
@@ -76,16 +76,16 @@ This datagram contains faked information for security reasons
 ### Making a prototype
 The next step was modify the 3d model. Instead of using relays we will use radio modules so a proper representation of the new model could be something like this:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=720/>
 </p>
 All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical drawings) but before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=720/>
 </p>
 
 After some time programming the functions (and thinking on how to compact all key code information in an Atmega 328P), I sucessfully tested the Radio frecuency commands using the prototype:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=720/>
 </p>
 
 With all functions tested and a Minimum Viable product done, I designed and produced a new PCB containing the RF modules so that's hopefully what will be used in the final product, there are more information of the [3D printing proccess](https://github.com/Mickyleitor/DomoticShutter/wiki/3D-Printed-parts) and the [new PCB](https://github.com/Mickyleitor/DomoticShutter/wiki/Schematics-&-Mechanical-drawings) in the wiki sections.
