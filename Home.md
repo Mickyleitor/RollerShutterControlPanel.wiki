@@ -13,7 +13,7 @@ And as I have the knowledge to create a solution to this, I wanted to expand the
 
 But the most important aspect of this, it's the experience acquired in the learning process by doing this.
 
-Beign an open project where anyone can be part of the design team; anyone can bring knowledge, comments and ideas for developing other improved Arduino compatible board or mechanical changes, improvements and any kind of contribution. The cost has been optimised as much as possible to accomodate any budget, reuse components that I already have and pursue the real open hardware’s spirit.
+Being an open project where anyone can be part of the design team; anyone can bring knowledge, comments and ideas for developing other improved Arduino compatible board or mechanical changes, improvements and any kind of contribution. The cost has been optimised as much as possible to accomodate any budget, reuse components that I already have and pursue the real open hardware’s spirit.
 
 # Tools and software used
 The tools and software used in this project are completely free (or trial period), to avoid the typical problems of licenses that usually give the proprietary software.
