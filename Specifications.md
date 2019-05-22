@@ -1,6 +1,6 @@
 ## User Requirements
 * User can control the shutters manually via buttons.
-* Arduino can interface with shutter via Radio frecuency (HTR108 device), see [hacking RF shutters article](https://github.com/Mickyleitor/DomoticShutter/wiki/Hacking-RF-shutters).
+* Arduino can interface with shutter via Radio frecuency (HTR108 device), see [hacking RF shutters article](https://github.com/Mickyleitor/DomoticShutter/wiki/How-I-hacked-my-shutters).
 * The system should move the shutters automatically according to an alarms table.
 * Four buttons will be used in order to accomplish with HCI compliants (Left/Up/Down/Right).
 
