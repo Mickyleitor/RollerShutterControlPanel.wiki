@@ -90,7 +90,7 @@ After some time programming the functions (and thinking on how to compact all ke
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo2.gif" width=360/>
 </p>
 
-Tested all RF functions and finished a Minimum Viable product I designed and produced a new PCB containing the RF modules so that's hopefully what will be used in the final product, there are more information of the [3D printing proccess](https://github.com/Mickyleitor/DomoticShutter/wiki/3D-Printed-parts) and the [new PCB](https://github.com/Mickyleitor/DomoticShutter/wiki/Schematics-&-Mechanical-drawings) in the wiki sections.
+With all functions tested and a Minimum Viable product done, I designed and produced a new PCB containing the RF modules so that's hopefully what will be used in the final product, there are more information of the [3D printing proccess](https://github.com/Mickyleitor/DomoticShutter/wiki/3D-Printed-parts) and the [new PCB](https://github.com/Mickyleitor/DomoticShutter/wiki/Schematics-&-Mechanical-drawings) in the wiki sections.
 <p align="center">
 <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_FrontLCD.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Front.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Back.png" width=220/>
 </p>
