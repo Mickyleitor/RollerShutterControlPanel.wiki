@@ -28,9 +28,9 @@ All my shutters was installed with its own hand transmitter and I know that almo
 Theorically we could decrypt the message and emulate the hand transmitter at our own knowing the pseudo-random generator, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
 ### Getting the signal
-I connected my Yaesu VR-120D scanner frecuency tunned on 433 Mhz to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
+I connected my scanner frequency (Yaesu VR-120D) to my PC using a 3.5 mm audio jack and configured the device as a LINE IN channel (like a microphone). In this way the signal received in the 433 Mhz frecuency (which is one of the ISM bands) will be streamed to the computer.
 
-As I'm not an audio expert I downloaded Audacity to record the signal and clearly see all the pulses in the message. I simply got one of the hand transmitter, tunned the scanner to 433 Mhz (I supposed this as it's where the vast majority of device are), start to record the audio and repeated the same command (from the hand transmitter) a lot of times.
+As I'm not an audio expert, I downloaded Audacity to record the signal and clearly see all the pulses in the message. Later I tunned the scanner to 433 Mh, start recording the audio in Audacity and repeated the same command (for example, open the shutter) from the hand transmitter a few times.
 
 And... this is what I get:
 <p align="center">
@@ -39,23 +39,23 @@ And... this is what I get:
 Pretty cool, eh? 
 
 ### Replicating the signal
-Inmediately I tried to replicate the command by using a cheap 433 Mhz receiver. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections.
+The next step was replicate the command by using a cheap 433 Mhz transmitter module. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections. The reason i did this was for pure curious, just to know what would happen.
 
 <p align="center">
   <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Building/Opening.gif" width=360/>
 </p>
-It succesfully opened the shutter!!
+But it successfully opened the shutter!!
 
-This was the point where I thought something is going wrong with my predictions as it doesn't follow any rolling key.
+This was the point where I thought something is going wrong with my thoughts as it doesn't follow any rolling key algoritm.
 
-Why? Because if it were a rolling key algoritm then the message may be different as what we replicated and the shutter controller wouldn't accepted the "replicated"-key as valid.
+Why? Because if it were a rolling key algoritm then the message should be different than what we sent and the shutter controller wouldn't accepted the "replicated"-key as valid.
 
 ### Decrypting the signal
-I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algoritms but I'm not a security expert thereupon I choosed record the signal, save it and reproduce when needed.
+I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algorithms but since I'm not a security expert I choosed record the raw signal, save it and reproduce when needed.
 
-It should be desirable, in the future, know the encryption algorithm so I can make a more efficient MCU memory usage.
+It's desirable, in the future, know the encryption algorithm so I can make a more efficient MCU memory usage.
 ### Recording all commands
-I created an excel containing all bits for each message but this task wasn't easy and I needed to automate the proccess in someway. I measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
+I created an excel containing all bits of each message. This task wasn't easy to do and I needed to automate the proccess in someway. I measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypulse.jpg" width=720/>
 </p>
@@ -63,11 +63,12 @@ I looked carefully at the pattern and noticed that at the beginning and the fina
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Audacitypattern.jpg" width=720/>
 </p>
-Later, I created a program in arduino IDE to automate the proccess to get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving in a buffer all the 92 subsecuent bits with a 490 uS delay in every bit.
+And with both assumptions I created a program in arduino IDE to automate the proccess and get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving the following 92 bits in a buffer with a 490 uS delay in every bit.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Montaje2.jpg" width=360/>
 </p>
-It's literally a looped code delaying 490 uS and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly save the 9 commands in a pair of hours:
+
+The code is literally a loop which is delaying 490 uS each bit and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly get all commands, saving a lot of time:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Excelmessages.jpg" width=720/></p>
 <p align="center">
@@ -79,7 +80,7 @@ The next step was modify the 3d model. Instead of using relays we will use radio
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=360/>
 </p>
-All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical Drawings) but before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
+All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical drawings) but before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=360/>
 </p>
