@@ -1,13 +1,12 @@
-When I first looked up and start to research how I can interface with my shutters to develop a domotic system, I read the shutters instructions and basically there are two options to accomplish it, via wiring or radio-frecuency (using the hand transmitter).
+When I first looked up and start researching how I can interface with my shutters to make a domotic system there are basically two ways to achieve that, via wiring or radio-frecuency (using the hand transmitter).
+There are about **6 buttons** in my room, two pairs per shutter (up and down).
 
-There are about **6 buttons** in my room, two pairs per shutter (up and down). The images only shows 2 pairs because somehow the one who did the holes for the buttons moved 10 cm left.
-
-So, my first thought was about commiting it via wiring... shouldn't be very hard, right?
-
+My first thought was about committing it via wiring... shouldn't be very hard, right?
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared1.JPG" width=280/>
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared2.JPG" width=280/>
 </p>
+<p align="center">These images only shows 2 pairs because somehow the one who did the holes for the buttons moved 10 cm left.</p>
 Technically speaking it's all about replacing the already-installed buttons by some kind of relay system to manage high power sources and interface them with a microcontroller.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/EmpotradoPared3.JPG" width=360/>
@@ -15,19 +14,18 @@ Technically speaking it's all about replacing the already-installed buttons by s
 
 ## Interfacing via Mechanical switchs
 As you can see the factor limiting here is the space available for the whole system.
-With this in mind, I modelled the environment with high accuracy to visually placing all elements before make any bought or just to know the viability of the project.
+To get an idea of the system I modelled the environment and placed all elements before make any purchase (or just to know the viability of the project).
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRelays3D.png" width=360/>
 </p>
-The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside), an annoying "click" sound everytime the system close or open the shutter and I  thought if there are other way to manipulate the shutters.
+The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside). Also, an annoying "click" sound everytime the system close or open the shutter. Finally I went for the second way to manipulate the shutters, via radio frecuency.
 
-
-_Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays even more compacted would be an affordable approach later._
+_Note: In that moment I never produced a pcb so maybe I could do the pcb containing the relays in an even more compacted space. Could be an affordable approach later, maybe?._
 
 ## Emulating a Radio frecuency hand transmitter
-All my shutters was installed with its own hand transmitter and I know that almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and make sure the subsecuent key sent by the other end follow a pseudo-random key according to a known generator.
+All my shutters was installed with its own hand transmitter and I know that almost every of this kind of controller have a rolling key algoritm for encrypt the messages. This rolling key is checked in both ends (shutter and hand transmitter) and it makes sure the subsecuent key follow a pseudo-random serie according to a known generator.
 
-Theorically we could decrypt the message and emulate the hand transmitter at our own, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
+Theorically we could decrypt the message and emulate the hand transmitter at our own knowing the pseudo-random generator, check [Veritasium channel](https://www.youtube.com/watch?v=CNodxp9Jy4A) applying the same principle to open a garage.
 
 ### Getting the signal
 I connected my Yaesu VR-120D scanner frecuency tunned on 433 Mhz to my PC using a 3.5 mm audio jack, configured the line as microphone device and waiting to get a good quality in the received signal.
