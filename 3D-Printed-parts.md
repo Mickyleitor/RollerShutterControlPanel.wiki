@@ -1,20 +1,15 @@
 This multidisciplinary project also covers a lot of 3D Design and Mechanical Engineering knowledge. Here we will cover all the 3D Design proccess.
-## Making the first prototype
-- Experiencia
-- Requisitos
-- Como
-- Fotos
-- Impresion
-- Testeo
-- Problemas
-## The second approach
-- Experiencia aprendida
-- Posibles arreglos
-- Fotos modelo
-- Precauciones
-- Modelo 3D final
-- Modelo 3D impreso
-## The final product
-- Fotos de como queda impreso
-- Videos testeado
-- Foto instalado
+## Making the first prototype (ToDo)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRelays3D.png" width=720/>
+</p>
+
+## The second approach (ToDo)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=720/>
+</p>
+
+## The final product (ToDo)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=720/>
+</p>
