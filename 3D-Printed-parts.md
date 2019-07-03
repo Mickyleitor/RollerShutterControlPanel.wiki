@@ -15,5 +15,5 @@ This multidisciplinary project also covers a lot of 3D Design and Mechanical Eng
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Back.png" width=360/>  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Front.png" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Back.png" width=330/>  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/PCB_Front.png" width=330/>
 </p>
