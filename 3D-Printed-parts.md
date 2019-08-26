@@ -9,7 +9,7 @@ This multidisciplinary project also covers a lot of 3D Design and Mechanical Eng
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Building/Demo1.gif" width=720/>
 </p>
 
-## The final product
+## The current prototype (not final)
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/WireframeRadio3D.png" width=720/>
 </p>
