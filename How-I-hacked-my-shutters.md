@@ -95,3 +95,5 @@ With all functions tested and a Minimum Viable product done, I designed and prod
 
 ### The future
 As i'm advancing in the project I'm learning a lot of engineering knowledge ranging from 3d printing tricks to encryption algoritms. The most intuitive part of this was replicating the signal but as I wrote before, it should be better know the encryption algorithm so I can program a new way to generate the messages by using a library.
+
+PS1: The protocol used by the remote controller is the RTS: Radio Technology Somfy, according to the [Roller shutter portfolio](https://www.drutex.eu/media/_upload/_promotion/ulotki/en/rolety_-_angielska_-_17-01-2017.pdf). This needs to be investigated and tested.
