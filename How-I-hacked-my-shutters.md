@@ -49,7 +49,7 @@ This was the point where I thought something is going wrong with my thoughts as 
 Why? Because if it were a rolling key algoritm then the message should be different than what we sent and the shutter controller wouldn't accepted the "replicated"-key as valid.
 
 ### Decrypting the signal
-I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algorithms but since I'm not a security expert I choosed record the raw signal, save it and reproduce when needed.
+I tested again with three more commands and successfully worked so I researched a bit some non-rolling key algorithms but since I'm not a security expert I chose record the raw signal, save it and reproduce when needed.
 
 It's desirable, in the future, know the encryption algorithm so I can make a more efficient [MCU memory usage](https://github.com/Mickyleitor/DomoticShutter/wiki/EEPROM-Data-registers).
 ### Recording all commands
