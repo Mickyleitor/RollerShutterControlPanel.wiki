@@ -30,7 +30,7 @@ The button layout. We have two alternatives: horizontal (Layout A) vs crossed (L
 ***Tools and session details***
 
 A prototype to test the experiment design have been developed. A sketch developed in Processing was created to simulate two button layout and record the time and number of selections.
-
+The session starts with the explanation of what the system do and esentially what actions is given to the user though the panel.
 
 **Results**
 
