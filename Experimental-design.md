@@ -82,11 +82,11 @@ The session starts with the explanation of what the system do and esentially wha
 
 | Layout | User Task | Starting condition | Inputs |  Time (s)   |
 |--------|-----------|--------------------|--------|-------------|
-|  A(-)  |    UT1    |        ST2         |    2   |             |
-|  B(+)  |    UT1    |        ST2         |    1   |             |
-|  A(-)  |    UT2    |        ST2         |    2   |             |
-|  B(+)  |    UT2    |        ST2         |    2   |             |
-|  A(-)  |    UT3    |        ST3         |    1   |             |
-|  B(+)  |    UT3    |        ST3         |    2   |             |
-|  A(-)  |    UT4    |        ST2         |    1   |             |
-|  B(+)  |    UT4    |        ST2         |    3   |             |
+|  A(-)  |    UT1    |        ST2         |        |             |
+|  B(+)  |    UT1    |        ST2         |        |             |
+|  A(-)  |    UT2    |        ST2         |        |             |
+|  B(+)  |    UT2    |        ST2         |        |             |
+|  A(-)  |    UT3    |        ST3         |        |             |
+|  B(+)  |    UT3    |        ST3         |        |             |
+|  A(-)  |    UT4    |        ST2         |        |             |
+|  B(+)  |    UT4    |        ST2         |        |             |
