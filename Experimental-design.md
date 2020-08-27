@@ -10,22 +10,39 @@ Two styles of button layout design (horizontal vs crossed layout): which button 
 
 ***Independent variables***
 
-The button layout. We have two alternatives: horizontal vs crossed layout.
+The button layout. We have two alternatives: horizontal (Layout A) vs crossed (Layout B).
 
 ***Dependent variables***
 * The difference of the number between the faster route to the asked action and the mistakes in selection.
 * The time to select the action
 
-**User Tasks**
+**User Tasks (ST)**
 * User task 1: "Lower the center roller shutter"
 * User task 2: "Activate the Job Mode"
 * User task 3: "Set on the sleep mode for today"
 * User task 4: "Set off the sleep mode for always"
 
-**Starting conditions**
-* Starting from Job Mode screen.
-* Starting from Roller shutter Left screen.
-* Starting from Roller shutter Center screen.
+**Starting conditions (SC)**
+* Starting 1 from Job Mode screen.
+* Starting 2 from Roller shutter Left screen.
+* Starting 3 from Roller shutter Center screen.
 
 ***Tools and session details***
+
 A prototype to test the experiment design have been developed. A sketch developed in Processing was created to simulate two button layout and record the time and number of selections.
+
+
+**Results**
+
+|         | Layout | User Task | Starting condition | Inputs |     Time    |
+|---------|--------|-----------|--------------------|--------|-------------|
+| User 1  |    A   |    UT1    |        ST1         |        |             |
+| User 2  |    A   |    UT2    |        ST2         |        |             |
+| User 3  |    A   |    UT3    |        ST3         |        |             |
+| User 4  |    A   |    UT4    |        ST2         |        |             |
+| User 5  |    A   |    UT5    |        ST3         |        |             |
+| User 6  |    B   |    UT1    |        ST1         |        |             |
+| User 7  |    B   |    UT2    |        ST2         |        |             |
+| User 8  |    B   |    UT3    |        ST3         |        |             |
+| User 9  |    B   |    UT4    |        ST2         |        |             |
+| User 10 |    B   |    UT5    |        ST3         |        |             |
