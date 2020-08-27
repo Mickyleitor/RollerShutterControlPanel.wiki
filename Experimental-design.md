@@ -34,13 +34,13 @@ The session starts with the explanation of what the system do and esentially wha
 
 **Results**
 
-| Layout | User Task | Starting condition | Inputs |     Time    |
+| Layout | User Task | Starting condition | Inputs |  Time (s)   |
 |--------|-----------|--------------------|--------|-------------|
-|  A(-)  |    UT1    |        ST2         |  13/3  |   68s/12s   |
-|  B(+)  |    UT1    |        ST2         |   15   |     49s     |
-|  A(-)  |    UT2    |        ST2         |        |             |
-|  B(+)  |    UT2    |        ST2         |   13   |     59s     |
-|  A(-)  |    UT3    |        ST3         |  54/20 |  24.4s/35s  |
-|  B(+)  |    UT3    |        ST3         |   46   |    34.5s    |
-|  A(-)  |    UT4    |        ST2         |   11   |    21.6s    |
-|  B(+)  |    UT4    |        ST2         |  11/37 | 18.3s/111s  |
+|  A(-)  |    UT1    |        ST2         |  13/3  |    68/12    |
+|  B(+)  |    UT1    |        ST2         |  15/4  |   49/26     |
+|  A(-)  |    UT2    |        ST2         |   14   |     40      |
+|  B(+)  |    UT2    |        ST2         |   13   |     59      |
+|  A(-)  |    UT3    |        ST3         |  54/20 |   24.4/35   |
+|  B(+)  |    UT3    |        ST3         |  46/59 |   34.5/103  |
+|  A(-)  |    UT4    |        ST2         |  11/18 |   21.6/37   |
+|  B(+)  |    UT4    |        ST2         |  11/37 |   18.3/111  |
