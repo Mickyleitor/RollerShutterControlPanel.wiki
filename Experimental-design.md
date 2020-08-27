@@ -34,15 +34,15 @@ The session starts with the explanation of what the system do and esentially wha
 
 **Results**
 
-|         | Layout | User Task | Starting condition | Inputs |     Time    |
-|---------|--------|-----------|--------------------|--------|-------------|
-| User 1  |    A   |    UT1    |        ST1         |        |             |
-| User 2  |    A   |    UT2    |        ST2         |        |             |
-| User 3  |    A   |    UT3    |        ST3         |        |             |
-| User 4  |    A   |    UT4    |        ST2         |        |             |
-| User 5  |    A   |    UT5    |        ST3         |        |             |
-| User 6  |    B   |    UT1    |        ST1         |        |             |
-| User 7  |    B   |    UT2    |        ST2         |        |             |
-| User 8  |    B   |    UT3    |        ST3         |        |             |
-| User 9  |    B   |    UT4    |        ST2         |        |             |
-| User 10 |    B   |    UT5    |        ST3         |        |             |
+| Layout | User Task | Starting condition | Inputs |     Time    |
+|--------|-----------|--------------------|--------|-------------|
+|  A(-)  |    UT1    |        ST2         |  13/3  |   68s/12s   |
+|  B(+)  |    UT1    |        ST2         |   15   |     49s     |
+|  A(-)  |    UT2    |        ST2         |        |             |
+|  B(+)  |    UT2    |        ST2         |   13   |     59s     |
+|  A(-)  |    UT3    |        ST3         |  54/20 |  24.4s/35s  |
+|  B(+)  |    UT3    |        ST3         |   46   |    34.5s    |
+|  A(-)  |    UT4    |        ST2         |   11   |    21.6s    |
+|  B(+)  |    UT4    |        ST2         |  11/37 | 18.3s/111s  |
+|  A(-)  |    UT1    |        ST2         |        |             |
+|  B(+)  |    UT1    |        ST2         |        |             |
