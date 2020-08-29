@@ -11,22 +11,17 @@ The main options are displayed in an horizontal lane while the suboptions and th
 
 ***Independent variables***
 
-The options layout. We have two alternatives: Horizontal (Layout A) vs Vertical (Layout B).
+The options layout. We have two alternatives: Vertical vs Horizontal.
 
 ***Dependent variables***
 * The difference of the number between the faster route to the asked action and the mistakes in selection.
 * The time to select the action
 
-**User Tasks (ST)**
-* User task 1: "Lower the center roller shutter"
-* User task 2: "Activate the Job Mode"
-* User task 3: "Set on the sleep mode for today"
-* User task 4: "Set off the sleep mode for always"
+**User Task**
+* The user us asked to lower the center roller shutter and activate the Job Mode.
 
-**Starting conditions (SC)**
-* Starting 1 from Job Mode screen.
-* Starting 2 from Roller shutter Left screen.
-* Starting 3 from Roller shutter Center screen.
+**Starting conditions**
+The starting conditions is changed in each Layout per user to avoid the learning curve of the user mainteining the same number of buttons required to perform the action.
 
 ***Tools and session details***
 
@@ -35,16 +30,18 @@ The session starts with the explanation of what the system do and esentially wha
 
 **Results**
 
-| Layout | User Task | Starting condition | Inputs |  Time (s)   |
-|--------|-----------|--------------------|--------|-------------|
-|  A(-)  |    UT1    |        ST2         |  13/3  |    68/12    |
-|  B(I)  |    UT1    |        ST2         |  15/4  |   49/26     |
-|  A(-)  |    UT2    |        ST2         |   14   |     40      |
-|  B(I)  |    UT2    |        ST2         |   13   |     59      |
-|  A(-)  |    UT3    |        ST3         |  54/20 |   24.4/35   |
-|  B(I)  |    UT3    |        ST3         |  46/59 |   34.5/103  |
-|  A(-)  |    UT4    |        ST2         |  11/18 |   21.6/37   |
-|  B(I)  |    UT4    |        ST2         |  11/37 |   18.3/111  |
+| Layout | Layout A (Buttons Pressed) | Layout A (time (s)) | Layout B (Buttons Pressed) | Layout B (time (s)) |
+|--------|----------------------------|---------------------|----------------------------|---------------------|
+|   User 1   | 11 | 18 | 13 | 22 |
+|   User 2   | 15 | 49 | 13 | 68 |
+|   User 3   | 13 | 19 | 12 | 15 |
+|   User 4   | 13 | 59 | 4  | 12 |
+|   User 5   | 14 | 26 | 4  | 40 |
+|   User 6   | 23 | 40 | 20 | 32 |
+|   User 7   | 8 | 25 | 6 | 20 |
+|   User 8   | 14| 30 | 12 | 35 |
+|   User 9   | 26 | 42 | 21 | 60 |
+|   User 10   | 10 | 50 | 6 | 30 |
 
 **Problem 2**
 
@@ -59,19 +56,17 @@ Two styles of button layout design (horizontal vs Crossed layout): which style b
 The options layout. We have two alternatives: Horizontal (Layout A) vs Crossed (Layout B).
 
 ***Dependent variables***
+
 * The difference of the number between the faster route to the asked action and the mistakes in selection.
 * The time to select the action
 
-**User Tasks (ST)**
-* User task 1: "Lower the left roller shutter"
-* User task 2: "Activate the Job Mode"
-* User task 3: "Set off the sleep mode for today"
-* User task 4: "Set on the sleep mode for always"
+**User Task**
 
-**Starting conditions (SC)**
-* Starting 1 from Job Mode screen.
-* Starting 2 from Roller shutter Right screen.
-* Starting 3 from Roller shutter Center screen.
+* The user is asked to lower the center roller shutter and switch off the sleep mode forever. And after, switch on the sleep mode for today.
+
+**Starting condition**
+
+The default start screen is the Job Mode screen. Leaving the screen untouched between the two test per user.
 
 ***Tools and session details***
 
@@ -80,13 +75,6 @@ The session starts with the explanation of what the system do and esentially wha
 
 **Results**
 
-| Layout | User Task | Starting condition | Inputs |  Time (s)   |
-|--------|-----------|--------------------|--------|-------------|
-|  A(-)  |    UT1    |        ST2         |        |             |
-|  B(+)  |    UT1    |        ST2         |        |             |
-|  A(-)  |    UT2    |        ST2         |        |             |
-|  B(+)  |    UT2    |        ST2         |        |             |
-|  A(-)  |    UT3    |        ST3         |        |             |
-|  B(+)  |    UT3    |        ST3         |        |             |
-|  A(-)  |    UT4    |        ST2         |        |             |
-|  B(+)  |    UT4    |        ST2         |        |             |
+| Layout | Layout A (Buttons Pressed) | Layout A (time (s)) | Layout B (Buttons Pressed) | Layout B (time (s)) |
+|--------|----------------------------|---------------------|----------------------------|---------------------|
+|   User 1   |   |  |  | |
