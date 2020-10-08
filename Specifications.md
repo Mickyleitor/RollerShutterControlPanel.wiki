@@ -1,3 +1,9 @@
+***
+
+<p align="center"><b>PAGE IS STILL WORKING IN PROGRESS</b></p>
+
+***
+
 ## User Requirements
 * User can control the shutters manually via buttons.
 * Arduino can interface with shutter via Radio frecuency (HTR108 device), see [hacking RF shutters article](https://github.com/Mickyleitor/DomoticShutter/wiki/How-I-hacked-my-shutters).
