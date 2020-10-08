@@ -1,3 +1,9 @@
+***
+
+<p align="center"><b>PAGE UNDER REVIEW</b></p>
+
+***
+
 | Memory Address |         Function        |  Payload Length  |  CRC length  |
 |:--------------:|:-----------------------:|:----------------:|:------------:|
 |     0x0000     |    Left Up Key command  |     92 bytes     |    1 byte    |
