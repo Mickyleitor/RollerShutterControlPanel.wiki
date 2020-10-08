@@ -6,13 +6,13 @@
 
 ## Board schematic
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/KiCad/DomoticShutterSchematic.jpg"/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterSchematic.jpg"/>
 </p>
 
 ## PCB Board
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/DomoticShutterBoardFront.jpg"/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterBoardFront.jpg"/>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/3Dmodel/DomoticShutterBoardBack.jpg"/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterBoardBack.jpg"/>
 </p>
