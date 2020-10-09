@@ -6,7 +6,7 @@
 
 ## Board Schematic
 
-<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_Schematic.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlPanel_Schematic.jpg" width=672/></a></div>
+<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_Schematic.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlPanel_Schematic.jpg" width=700/></a></div>
 
 ## PCB Board
 
