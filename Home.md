@@ -4,7 +4,7 @@
 The Roller Shutter Control Panel is released as “open hardware” involving 3d printed parts, electronic devices and a PCB board with an ATMega328P microcontroller and ESP8266 Wifi Module.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterPanel.jpg" width=360/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlPanel.jpg" width=360/>
 </p>
 
 # Motivation
