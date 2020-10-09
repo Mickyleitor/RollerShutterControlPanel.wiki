@@ -3,9 +3,9 @@ There are about **6 buttons** in my room, two pairs per shutter (up and down).
 
 My first thought was about committing it via wiring... shouldn't be very hard, right?
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/EmpotradoPared1.JPG" width=220/>
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/EmpotradoPared2.JPG" width=220/>
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/EmpotradoPared3.JPG" width=220/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/EmpotradoPared1.JPG" width=220/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/EmpotradoPared2.JPG" width=220/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/EmpotradoPared3.JPG" width=220/>
 </p>
 <p align="center">These images only shows 2 pairs because somehow the one who did the holes for the buttons moved 10 cm left.</p>
 Technically speaking it's all about replacing the already-installed buttons by some kind of relay system to manage high power sources and interface them with a microcontroller.
@@ -14,7 +14,7 @@ Technically speaking it's all about replacing the already-installed buttons by s
 As you can see the factor limiting here is the space available for the whole system.
 To get an idea of the system I modelled the environment and placed all elements before make any purchase (or just to know the viability of the project).
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/WireframeRelays3D.png" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControl3D_Relay.png" width=720/>
 </p>
 The conclusion I reached was that with this approach I will get a bunch of relays occupying a lot of space (also I wonder if it'll impact in the temperature inside). Also, an annoying "click" sound everytime the system close or open the shutter. Finally I went for the second way to manipulate the shutters, via radio frecuency.
 
@@ -32,7 +32,7 @@ As I'm not an audio expert, I downloaded Audacity to record the signal and clear
 
 And... this is what I get:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Audacitymessage.jpg" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Audacitymessage.jpg" width=720/>
 </p>
 Pretty cool, eh? 
 
@@ -40,7 +40,7 @@ Pretty cool, eh?
 The next step was replicate the command by using a cheap 433 Mhz transmitter module. For this I had another 3.5mm audio jack with free ends so I connected the audio L/R channel to the DATA pin of the module and both ground connections. The reason i did this was for pure curious, just to know what would happen.
 
 <p align="center">
-  <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Images/Opening.gif" width=360/>
+  <img src="https://github.com/Mickyleitor/DomoticShutter/raw/master/Docs/Photos/Opening.gif" width=360/>
 </p>
 But it successfully opened the shutter!!
 
@@ -55,20 +55,20 @@ It's desirable, in the future, know the encryption algorithm so I can make a mor
 ### Recording all commands
 I created an excel containing all bits of each message. This task wasn't easy to do and I needed to automate the proccess in someway. Therefore i measured the bit period which is approximately 490 uS (bitrate ~2 Kb/s):
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Audacitypulse.jpg" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Audacitypulse.jpg" width=720/>
 </p>
 I looked carefully at the pattern and noticed that at the beginning and the final of each message there was the sequence "0000111100001111000011111111"
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Audacitypattern.jpg" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Audacitypattern.jpg" width=720/>
 </p>
 And with both assumptions I created a program in arduino IDE to automate the proccess and get all messages saved in an excel. I know that the first bytes will be 0x0F0F0FF therefore I could listen all the time until the secuence is found, saving the following 92 bits in a buffer with a 490 uS delay in every bit.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Montaje2.jpg" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Montaje2.jpg" width=720/>
 </p>
 
 The code is literally a loop which is delaying 490 uS each bit and saving in an array the logic level state of the receiver pin from the 433 Mhz module, printing the array in the console so I can quickly get all commands, saving a lot of time:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Excelmessages.jpg" width=720/></p>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Excelmessages.jpg" width=720/></p>
 <p align="center">
 This datagram contains faked information for security reasons
 </p>
@@ -76,21 +76,21 @@ This datagram contains faked information for security reasons
 ### Making a prototype
 The next step was modify the 3d model. Instead of using relays we will use radio modules so a proper representation of the new model could be something like this:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/WireframeRadio3D.png" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControl3D_v1.png" width=720/>
 </p>
 All relays have been removed and a new PCB was developed for this purpose (see Schematics & Mechanical drawings) but before any PCB manufacturing I wanted to be sure on the feasibility of the system so I did it in a pre-drilled plate.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Demo1.gif" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Demo1.gif" width=720/>
 </p>
 
 After some time programming the functions (and thinking on how to compact all key code information in an Atmega 328P), I sucessfully tested the Radio frecuency commands using the prototype:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/Demo2.gif" width=720/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/Demo2.gif" width=720/>
 </p>
 
 With all functions tested and a Minimum Viable product done, I designed and produced a new PCB containing the RF modules so that's hopefully what will be used in the final product, there are more information of the [3D printing proccess](https://github.com/Mickyleitor/DomoticShutter/wiki/3D-Printed-parts) and the [new PCB](https://github.com/Mickyleitor/DomoticShutter/wiki/Schematics-&-Mechanical-drawings) in the wiki sections.
 <p align="center">
-<img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/PCB_FrontLCD.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/PCB_Front.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/PCB_Back.png" width=220/>
+<img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/PCB_FrontLCD_v1.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/PCB_Front_v1.png" width=220/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/PCB_Back_v1.png" width=220/>
 </p>
 
 ### The future
