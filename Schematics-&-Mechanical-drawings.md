@@ -4,9 +4,11 @@
 
 ***
 
-## [Board Schematic](https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Diagrams/ControllerPanel_schematic.pdf)
+## Board Schematic
+
+<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_Schematic.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlPanel_Schematic.jpg" width=672/></a></div>
 
 ## PCB Board
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterBoardFront.jpg" width="360"/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Images/DomoticShutterBoardBack.jpg" width="360" />
-</p>
+
+
+<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_PCB.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardFront.png" width=600/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardBack.png" width=600/></a></div>
