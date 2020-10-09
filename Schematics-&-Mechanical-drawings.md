@@ -11,4 +11,4 @@
 ## PCB Board
 
 
-<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_PCB.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardFront.png" width=500/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardBack.png" width=500/></a></div>
+<div align="center"><a href="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/RollerShutterControlPanel_PCB.pdf"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardFront.png" width=400/><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/RollerShutterControlBoardBack.png" width=400/></a></div>
