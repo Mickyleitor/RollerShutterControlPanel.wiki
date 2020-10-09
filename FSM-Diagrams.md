@@ -6,5 +6,5 @@
 
 ## Console diagram
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Diagrams/Consola.jpg"/>
+  <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/Consola.jpg"/>
 </p>
