@@ -1,9 +1,14 @@
-Experimental designs results:
-***
-**Problem 1**
+Designing interactive systems is not just about the physical design of the system itself but also understanding and choosing how the artifact is going to affect the way people work or live, knowing how the user achieve goals within constraints.
 
-Two styles of option layout design (horizontal vs Vertical layout): which style layout is easier to manage?
-The main options are displayed in an horizontal lane while the suboptions and the diferents modes are displayed going up and down (vertical layout).
+This is known as User-Centered Design which greatly increase the quality of the final product as it tries to meet the user expectations by knowing how they interact with early-stage prototypes since the begining of the whole design process.
+
+***
+
+In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles.
+
+**Problem**
+
+Two styles of button layout design (horizontal vs Crossed layout): which style button layout is easier to manage?
 
 ***Hyphotesis***
 * Users will reach faster do asked option in the horizontal layout due the nature of trying to reach other options typing the left-right arrows.
