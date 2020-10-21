@@ -62,7 +62,7 @@ The user is asked to switch on/off the sleep mode forever.
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment2.jpg" height=300/></p>
 
 # Conclusion
-The results throw an interesting data where not only approves our main hypothesis but also improve its perfomance on non-daily basis tasks. 
+The results throw an interesting data in which not only approve our main hypothesis but also improve its performance on non-daily basis tasks.
 
 * The data consistently shows the user will take **~41% more** time with Horizontal layout compared to **crossed layout**. 
 * There is a difference of at least **~30% more** times buttons pressed in layout (B) than in the **crossed layout**.
