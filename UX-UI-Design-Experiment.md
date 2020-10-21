@@ -4,9 +4,9 @@ This is known as User-Centered Design and also greatly increase the quality of t
 
 ***
 
-In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles.
+In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles done to 20 users with age ranging from 20-50.
 
-**Problem**
+# Problem
 
 Two styles of button layout design (Crossed vs horizontal layout): which layout is easier to manage?
 
@@ -15,76 +15,40 @@ Two styles of button layout design (Crossed vs horizontal layout): which layout 
 </p>
 <p align="center">Crossed Layout (A) ---------------------- Horizontal Layout (B)</p>
 
-***Hyphotesis***
-* Users will intuitively understand the Up/Down button for Raise/Lower and Left/Right for select the roller shutter meanwhile there will be no significatively diferences with non-daily basic tasks like configuring modes.
+# Hyphotesis
+* Users will intuitively understand the Up/Down button as Raise/Lower action and Left/Right for select the roller shutter meanwhile there will be no significatively diferences with non-daily basic tasks like configuring modes.
 * The null hypothesis is that there will be no difference between horizontal and crossed layout style at all.
 
-***Independent variables***
+# Controlled experiment details
 
-The options layout. We have two alternatives: Vertical vs Horizontal.
+A virtual interface have been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elpased and number of buttons pressed.
 
-***Dependent variables***
-* The difference of the number between the faster route to the asked action and the mistakes in selection.
-* The time to select the action
+The session starts with a brief summary of what the system do and which actions can be requested. The first displayed layout is randomized and no priorization have been made between layouts so the learning curve effect is avoid in the dataset.
 
-**User Task**
-* The user us asked to lower the center roller shutter and activate the Job Mode.
+**Independent variables**
 
-**Starting conditions**
-The starting conditions is changed in each Layout per user to avoid the learning curve of the user mainteining the same number of buttons required to perform the action.
+The options layout. We have two alternatives: Crossed Layout (A) vs Horizontal Layout (B).
 
-***Tools and session details***
+**Dependent variables**
+* The number of buttons pressed to perform the requested action.
+* The time elapsed between an action is requested and when the action is actually executed.
 
-A prototype to test the experiment design have been developed. A sketch developed in Processing was created to simulate two button layout and record the time and number of selections (In this experiment the horizontal button layout was used).
-The session starts with the explanation of what the system do and esentially what actions is given to the user though the panel.
+# User Tasks
 
-**Results**
+The experiment has been splitted in two, one for daily basis tasks and the other for non-daily tasks.
 
-| Layout | Layout A (Buttons Pressed) | Layout A (time (s)) | Layout B (Buttons Pressed) | Layout B (time (s)) |
-|--------|----------------------------|---------------------|----------------------------|---------------------|
-|   User 1   | 11 | 18 | 13 | 22 |
-|   User 2   | 15 | 49 | 13 | 68 |
-|   User 3   | 13 | 19 | 12 | 15 |
-|   User 4   | 13 | 59 | 4  | 12 |
-|   User 5   | 14 | 26 | 4  | 40 |
-|   User 6   | 23 | 40 | 20 | 32 |
-|   User 7   | 8 | 25 | 6 | 20 |
-|   User 8   | 14| 30 | 12 | 35 |
-|   User 9   | 26 | 42 | 21 | 60 |
-|   User 10   | 10 | 50 | 6 | 30 |
+## Task 1
 
-**Problem 2**
+The user is asked to Lower or Raise a random roller shutter.
 
-Two styles of button layout design (horizontal vs Crossed layout): which style button layout is easier to manage?
+### Results
+* The mean time the user lasted perfoming the task in horizontal layout (B) is +41% more than in the horizontal layout (B).
+* The mean number of buttons pressed to perform the task in horizontal layout (B) is +50% more than in the horizontal layout (B).
 
-***Hyphotesis***
-* Users will intuitively assign the center buttons as a way to "do the action" (up / down roller shutter | OK option | + as Up and - as Down) and the left-right to change the current menu so maybe with the crossed layout button the user will switch faster though menu.
-* The null hypothesis is that there will be no difference between horizontal and vertical layout style 
+## Task 2
 
-***Independent variables***
+The user is asked to switch on/off the sleep mode forever.
 
-The options layout. We have two alternatives: Horizontal (Layout A) vs Crossed (Layout B).
-
-***Dependent variables***
-
-* The difference of the number between the faster route to the asked action and the mistakes in selection.
-* The time to select the action
-
-**User Task**
-
-* The user is asked to lower the center roller shutter and switch off the sleep mode forever. And after, switch on the sleep mode for today.
-
-**Starting condition**
-
-The default start screen is the Job Mode screen. Leaving the screen untouched between the two test per user.
-
-***Tools and session details***
-
-A prototype to test the experiment design have been developed. A sketch developed in Processing was created to simulate two button layout and record the time and number of selections.
-The session starts with the explanation of what the system do and esentially what actions is given to the user though the panel.
-
-**Results**
-
-| Layout | Layout A (Buttons Pressed) | Layout A (time (s)) | Layout B (Buttons Pressed) | Layout B (time (s)) |
-|--------|----------------------------|---------------------|----------------------------|---------------------|
-|   User 1   |   |  |  | |
+### Results
+* The mean time the user lasted perfoming the task in horizontal layout (B) is +41% more than in the horizontal layout (B).
+* The mean number of buttons pressed to perform the task in horizontal layout (B) is +30% more than in the horizontal layout (B).
