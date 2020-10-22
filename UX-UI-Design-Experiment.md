@@ -1,6 +1,6 @@
 Designing interactive systems is not just about the physical design of the system itself but also understanding and choosing how the artifact is going to affect the way people work or live, knowing how the user achieve goals within constraints.
 
-This is known as User-Centered Design and also greatly increase the quality of the final product as it tries to meet the user expectations by knowing how they interact with early-stage prototypes since the begining of the whole design process.
+This is known as User-Centered Design and it greatly increases the quality of the final product as it tries to meet the user expectations by knowing how they interact with early-stage prototypes since the begining of the whole design process.
 
 ***
 
@@ -21,9 +21,9 @@ Two styles of button layout design (Crossed vs horizontal layout): which layout 
 
 # Controlled experiment details
 
-A virtual interface have been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elpased and number of buttons pressed.
+A virtual interface has been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elpased and the count number of pressed buttons.
 
-The session starts with a brief summary of what the system do and which actions can be requested. The first displayed layout is randomized and no priorization have been made between layouts so the learning curve effect is avoid in the dataset.
+The session starts with a brief summary of what the system does and which actions can be requested. The first displayed layout is randomized and no priorization has been made between layouts so the learning curve effect is avoid in the dataset.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/GUI_Experiment.JPG" height=250/> <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/UserExperiment.jpg" height=250/>
@@ -34,8 +34,8 @@ The session starts with a brief summary of what the system do and which actions 
 The options layout. We have two alternatives: Crossed Layout (A) vs Horizontal Layout (B).
 
 **Dependent variables**
-* The number of buttons pressed to perform the requested action.
-* The time elapsed between an action is requested and when the action is actually executed.
+* The count number of pressed buttons to perform the requested action.
+* The time elapsed between when an action is requested and the action is actually executed.
 
 # User Tasks
 
@@ -47,7 +47,7 @@ The user is asked to Lower or Raise a random roller shutter.
 
 ### Results
 * The mean time the user lasted perfoming the task in horizontal layout (B) is +42% more than in the crossed layout (A).
-* The mean number of buttons pressed to perform the task in horizontal layout (B) is +51% more than in the crossed layout (A).
+* The mean number of pressed buttons to perform the task in horizontal layout (B) is +51% more than in the crossed layout (A).
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment1.jpg" height=300/></p>
 
@@ -57,16 +57,16 @@ The user is asked to switch on/off the sleep mode forever.
 
 ### Results
 * The mean time the user lasted perfoming the task in horizontal layout (B) is +40% more than in the crossed layout (A).
-* The mean number of buttons pressed to perform the task in horizontal layout (B) is +30% more than in the crossed layout (A).
+* The mean number of pressed buttons to perform the task in horizontal layout (B) is +30% more than in the crossed layout (A).
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment2.jpg" height=300/></p>
 
 # Conclusion
-The results throw an interesting data in which not only approve our main hypothesis but also improve its performance on non-daily basis tasks.
+The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
 
-* The data consistently shows the user will take **~41% more** time with Horizontal layout compared to **crossed layout**. 
-* There is a difference of at least **~30% more** times buttons pressed in layout (B) than in the **crossed layout**.
+* The results consistently show that the user will take **~41% more** time with horizontal layout compared to **crossed layout**. 
+* There is a difference of at least **~30% more** times of pressed buttons in horizontal layout than in the **crossed layout**.
 
-There are significatively differences in the mean number of buttons pressed comparing two experiments dropping from 50% to 30% comparing both layouts. This can be explained because in non-daily tasks where the users have to navigate through more complicated menus and on how the icons of the LCD is positioned, users will quickly assign the buttons below the icon in the horizontal layout and consecuently the performance between each layout are no longer so significant.
+There are significatively differences in the mean number of pressed buttons dropping from 51% in task 1 to 30% in task 2 comparing two layouts. This can be explained because in non-daily tasks users have to navigate through more complicated menus. Moreover in the horizontal layout the icons on the LCD are positioned right above the buttons and consecuently the performance between each layout is no longer so significant.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
