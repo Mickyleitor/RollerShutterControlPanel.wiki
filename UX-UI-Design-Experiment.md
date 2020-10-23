@@ -64,9 +64,9 @@ The user is asked to switch on/off the sleep mode forever.
 # Conclusion
 The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
 
-* The results consistently show that the user will take **~41% more** time with horizontal layout compared to **crossed layout**. 
+* The results consistently show that the user will take **~40% more** time with horizontal layout compared to **crossed layout**. 
 * There is a difference of at least **~30% more** times of pressed buttons in horizontal layout than in the **crossed layout**.
 
-There are significatively differences in the mean number of pressed buttons dropping from 51% in task 1 to 30% in task 2 comparing two layouts. This can be explained because in non-daily tasks users have to navigate through more complicated menus. Moreover in the horizontal layout the icons on the LCD are positioned right above the buttons and consecuently the performance between each layout is no longer so significant.
+The horizontal layout can help users in Task 2, where users have to navigate through more complicated menus, as they quickly recognize which button should be pressed to do a specific action because the icon commands are shown right above the physical buttons. Consecuently, the relative differences in the mean number of pressed buttons between each layout is no longer so significant dropping from 51% in task 1 to 30% in task 2.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
