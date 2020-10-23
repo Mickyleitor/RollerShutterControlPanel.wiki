@@ -39,15 +39,16 @@ The options layout. We have two alternatives: Crossed Layout (A) vs Horizontal L
 
 # User Tasks
 
-The experiment has been splitted in two, one for daily basis tasks and the other for non-daily tasks.
+The experiment has been splitted in two, one for daily basis tasks and the other for non-daily tasks. 
+The results of the measurements are gathered to get mean values.
 
 ## Task 1
 
 The user is asked to Lower or Raise a random roller shutter.
 
 ### Results
-* The mean time the user lasted perfoming the task in horizontal layout (B) is +42% more than in the crossed layout (A).
-* The mean number of pressed buttons to perform the task in horizontal layout (B) is +51% more than in the crossed layout (A).
+* Users, on average, are 30% faster performing the task with the layout A.
+* In average values, users press 34% less buttons to get the task done with the layout A.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment1.jpg" height=300/></p>
 
@@ -56,17 +57,17 @@ The user is asked to Lower or Raise a random roller shutter.
 The user is asked to switch on/off the sleep mode forever.
 
 ### Results
-* The mean time the user lasted perfoming the task in horizontal layout (B) is +40% more than in the crossed layout (A).
-* The mean number of pressed buttons to perform the task in horizontal layout (B) is +30% more than in the crossed layout (A).
+* Users, on average, are 28% faster performing the task with the layout A.
+* In average values, users press 23% less buttons to get the task done with the layout A.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment2.jpg" height=300/></p>
 
-As you may notice, the relative variation of the mean number of pressed buttons dropped from 50% in task 1 to 30% in task 2. In the horizontal layout, users pressed less wrongly buttons, comparing both tasks, because the commands icon are shown right above the physical buttons which make it easier for recognition rather than recall at more complicated menus.
+As you may notice, the relative variation of the mean number of pressed buttons dropped from 34% in task 1 to 23% in task 2. In the horizontal layout, users pressed less wrongly buttons, comparing both tasks, because the commands icon are shown right above the physical buttons which make it easier for recognition rather than recall at more complicated menus.
 
 # Conclusion
 The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
 
-* The results consistently show that the user will take **~40% more** time with horizontal layout compared to **crossed layout**. 
-* There is a difference of at least **~30% more** times of pressed buttons in horizontal layout than in the **crossed layout**.
+* The results consistently show that the user will be 29% faster in the **crossed layout**. 
+* At least **~23%** less times pressed buttons in the **crossed layout**.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
