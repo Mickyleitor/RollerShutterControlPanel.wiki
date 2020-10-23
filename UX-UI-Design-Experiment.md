@@ -67,7 +67,7 @@ As you may notice, the relative variation of the mean number of pressed buttons 
 # Conclusion
 The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
 
-* The results consistently show that the user will be 29% faster in the **crossed layout**. 
-* At least **~23%** less times pressed buttons in the **crossed layout**.
+* The results consistently show that the user will be **29% faster** in the **crossed layout**. 
+* At least **~23% less** times pressed buttons in the **crossed layout**.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
