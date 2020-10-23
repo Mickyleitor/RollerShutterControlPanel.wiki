@@ -66,6 +66,6 @@ As you may notice, the relative variation of the mean number of pressed buttons 
 
 # Conclusion
 * The results consistently show that the user will be **29% faster** in the **crossed layout**. 
-* At least **~23% less** times pressed buttons in the **crossed layout**.
+* Better _error prevention_ in the **crossed layout** with at least **23% fewer** buttons pressed.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
