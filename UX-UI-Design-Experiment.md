@@ -61,12 +61,12 @@ The user is asked to switch on/off the sleep mode forever.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment2.jpg" height=300/></p>
 
+As you might noticed, the relative variation of the mean number of pressed buttons dropped from 50% in task 1 to 30% in task 2. In the horizontal layout, users pressed less wrongly buttons, comparing both tasks, because the commands icon are shown right above the physical buttons which make it easier for recognition rather than recall at more complicated menus.
+
 # Conclusion
 The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
 
 * The results consistently show that the user will take **~40% more** time with horizontal layout compared to **crossed layout**. 
 * There is a difference of at least **~30% more** times of pressed buttons in horizontal layout than in the **crossed layout**.
-
-The horizontal layout can help users in Task 2, where users have to navigate through more complicated menus, as they quickly recognize which button should be pressed to do a specific action because the icon commands are shown right above the physical buttons. Consecuently, the relative differences in the mean number of pressed buttons between each layout is no longer so significant dropping from 51% in task 1 to 30% in task 2.
 
 Summarizing the results, there is an **increased** performance according to the analyzed dependent variables in the **crossed layout**.
