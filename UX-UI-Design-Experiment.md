@@ -23,7 +23,7 @@ Two styles of button layout design (Crossed vs horizontal layout): which layout 
 
 A virtual interface has been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elpased and the count number of pressed buttons.
 
-The session starts with a brief summary of what the system does and which actions can be requested. The first displayed layout is randomized and no priorization has been made between layouts so the learning curve effect is avoid in the dataset.
+The session starts with a brief summary of what the system does and which actions can be requested. The first displayed layout is randomized and no priorization has been made between layouts so the learning curve effect is avoided in the dataset.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/GUI_Experiment.JPG" height=250/> <img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Photos/UserExperiment.jpg" height=250/>
@@ -61,7 +61,7 @@ The user is asked to switch on/off the sleep mode forever.
 
 <p align="center"><img src="https://raw.githubusercontent.com/Mickyleitor/DomoticShutter/master/Docs/Figures/statistic_experiment2.jpg" height=300/></p>
 
-As you might noticed, the relative variation of the mean number of pressed buttons dropped from 50% in task 1 to 30% in task 2. In the horizontal layout, users pressed less wrongly buttons, comparing both tasks, because the commands icon are shown right above the physical buttons which make it easier for recognition rather than recall at more complicated menus.
+As you may notice, the relative variation of the mean number of pressed buttons dropped from 50% in task 1 to 30% in task 2. In the horizontal layout, users pressed less wrongly buttons, comparing both tasks, because the commands icon are shown right above the physical buttons which make it easier for recognition rather than recall at more complicated menus.
 
 # Conclusion
 The results throw some interesting data in which our main hypothesis is not only approved but also the performance is improved on non-daily basis tasks.
