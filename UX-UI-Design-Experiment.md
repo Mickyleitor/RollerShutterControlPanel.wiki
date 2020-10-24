@@ -1,10 +1,10 @@
-Designing interactive systems is not just about the physical design of the system itself but also understanding and choosing how the artifact is going to affect the way people work or live, knowing how the user achieve goals within constraints.
+Designing interactive systems is not just about the physical design of the system itself but also understanding and choosing how the artifact is going to affect the way people work or live, researching how the user achieve goals within constraints.
 
 This is known as User-Centered Design and it greatly increases the quality of the final product as it tries to meet the user expectations by knowing how they interact with early-stage prototypes since the begining of the whole design process.
 
 ***
 
-In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles done to 20 users with age ranging from 20 to 50.
+In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles done to 20 participants with age ranging from 20 to 50.
 
 # Problem
 
