@@ -4,7 +4,7 @@ This is known as User-Centered Design and it greatly increases the quality of th
 
 ***
 
-In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles done to 20 users with age ranging from 20-50.
+In this chapter, we summary a controlled experiment as an evaluation technique to choose between two interface styles done to 20 users with age ranging from 20 to 50.
 
 # Problem
 
@@ -21,7 +21,7 @@ Two styles of button layout design (Crossed vs horizontal layout): which layout 
 
 # Controlled experiment details
 
-A virtual interface has been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elpased and the count number of pressed buttons.
+A virtual interface has been developed in Processing to test the hyphotesis, simulating the layouts (Crossed and Horizontal) with the feature to record the time elapsed and the count number of pressed buttons.
 
 The session starts with a brief summary of what the system does and which actions can be requested. The first displayed layout is randomized and no priorization has been made between layouts so the learning curve effect is avoided in the dataset.
 
@@ -40,7 +40,6 @@ The options layout. We have two alternatives: Crossed Layout (A) vs Horizontal L
 # User Tasks
 
 The experiment has been splitted in two, one for daily basis tasks and the other for non-daily tasks. 
-The results of the measurements are gathered to get mean values.
 
 ## Task 1
 
